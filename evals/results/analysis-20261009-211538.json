@@ -1,0 +1,74 @@
+{
+  "run_at": "2026-10-09T21:15:34",
+  "ingestion": {
+    "documents": 4,
+    "chunks": 22,
+    "chunks_per_document": {
+      "01_working_hours_and_overtime.md": 7,
+      "02_vacation.md": 6,
+      "03_fgts_and_notice_period.md": 5,
+      "04_salary_bands.md": 4
+    },
+    "chunks_missing_fields": 0,
+    "longest_chunk_words": 69,
+    "word_coverage_by_document": {
+      "01_working_hours_and_overtime.md": 1.0,
+      "02_vacation.md": 1.0,
+      "03_fgts_and_notice_period.md": 1.0,
+      "04_salary_bands.md": 1.0
+    },
+    "index_vectors": 22,
+    "index_matches_chunks": true,
+    "index_vector_norm": 1.0,
+    "rerun_skips_everything": true
+  },
+  "retrieval_in_scope": {
+    "questions": 16,
+    "dense": {
+      "recall@1": 0.938,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.958
+    },
+    "bm25": {
+      "recall@1": 0.75,
+      "recall@3": 0.938,
+      "recall@5": 1.0,
+      "mrr": 0.839
+    },
+    "hybrid": {
+      "recall@1": 0.875,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.927
+    }
+  },
+  "threshold": {
+    "threshold": 0.45,
+    "in_scope_best_score": {
+      "min": 0.558,
+      "median": 0.7575000000000001,
+      "max": 0.834
+    },
+    "out_of_scope_best_score": {
+      "min": 0.134,
+      "median": 0.3535,
+      "max": 0.465
+    },
+    "false_refusals": [],
+    "false_accepts": [
+      "h-out-travel-reimbursement"
+    ],
+    "search_ms_median": 21.6
+  },
+  "access": {
+    "queries_checked": 52,
+    "restricted_chunks_returned": 0,
+    "leaks": []
+  },
+  "audit": {
+    "rows_before_purge": 2,
+    "rows_after_purge": 2,
+    "old_row_removed": true
+  }
+}
